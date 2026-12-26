@@ -1,0 +1,6 @@
+{
+  "name": "JESA GYM AI",
+  "description": "Multi-tenant gym management platform for gyms across India with role-based access, member management, QR attendance, billing, reports, and an AI admin assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
